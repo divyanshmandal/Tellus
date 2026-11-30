@@ -1,0 +1,18 @@
+/* Content script base styles - injected as CSS file */
+
+#lingolive-subtitle-container {
+  position: fixed;
+  bottom: 8%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2147483647;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  max-width: 85vw;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+  opacity: 0;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}

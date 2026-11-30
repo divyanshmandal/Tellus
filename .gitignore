@@ -1,0 +1,22 @@
+# Environment secrets (NEVER commit)
+.env
+.env.local
+backend/.env
+
+# Node / Vite
+node_modules/
+extension/dist/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.pt
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
